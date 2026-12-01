@@ -1,7 +1,7 @@
 import pandas as pd
 import streamlit as st #these arent enough, you need the requirements.txt file
 
-st.title("churn baby churn")
+st.title("churn baby churn!")
 
 df=pd.read_csv("Telco_customer_churn.csv") #/content doesnt exist in github, and it doesnt run in jupiter, so remove the /content
 
